@@ -13,12 +13,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1 align="center">Hey, I'm Esdras. 👋</h1>
+## Hey, I'm Esdras
 
 ### About Me
-- Currently an engineer @ LexData Labs, working on data infra and systems for computer vision applications.
-- Interested in distributed systems, networking, browser tech, and cloud-based OS virtualization
-
+- SWE @ LexData Labs, building data infra and systems for vision integrations.
+- Exploring distributed systems, networking, browser internals, and cloud computing/OS virtualization.
+- Reading *The Design and Implementation of the FreeBSD Operating Systems* (Might not finish it).
 
 ### Connect With Me
 - LinkedIn: https://www.linkedin.com/in/esdras-ntuyenabo-7b254121a/
