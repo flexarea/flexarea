@@ -18,7 +18,6 @@ Here are some ideas to get you started:
 ### About Me
 - Currently an engineer @ LexData Labs, working on data infra and systems for computer vision applications.
 - Interested in distributed systems, networking, browser tech, and cloud-based OS virtualization
-- Learning about...
 
 
 ### Connect With Me
